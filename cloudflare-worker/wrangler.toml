@@ -1,0 +1,10 @@
+name = "geek-ai-music-backend"
+main = "src/index.ts"
+compatibility_date = "2024-05-01"
+
+workers_dev = false
+route = "geekaiapp.top/api/*"
+
+[[kv_namespaces]]
+binding = "GEEK_MUSIC_KV"
+id = "YOUR_KV_NAMESPACE_ID_HERE"

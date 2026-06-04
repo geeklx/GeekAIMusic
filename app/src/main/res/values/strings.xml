@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">GeekAIMusic</string>
+    <string name="local_files">本地歌曲</string>
+    <string name="online_playlist">在线歌单</string>
+    <string name="lyrics">动态歌词</string>
+    <string name="recommendations">每日推荐</string>
+    <string name="community">社区互动</string>
+    <string name="stats">听歌统计</string>
+    <string name="floating_lyrics">桌面悬浮歌词</string>
+    <string name="dark_mode">暗黑模式</string>
+    <string name="light_mode">明亮模式</string>
+    <string name="gemini_generating">Gemini 正在搜索/生成歌词...</string>
+    <string name="local_scan">扫描本地流媒体</string>
+    <string name="scan_completed">扫描存储完成</string>
+    <string name="play">播放</string>
+    <string name="pause">暂停</string>
+    <string name="next">下一首</string>
+    <string name="previous">上一首</string>
+    <string name="add_to_playlist">添加到歌单</string>
+    <string name="share_music">分享心得至社区</string>
+    <string name="music_thoughts">输入你想说的话...</string>
+    <string name="post">发布</string>
+    <string name="login_with_social">社交账号一键登录</string>
+    <string name="simulate_api">Cloudflare 同步已开启</string>
+    <string name="offline_caching">离线缓存状态</string>
+    <string name="cached">已离线缓存</string>
+    <string name="not_cached">在线播放中</string>
+</resources>

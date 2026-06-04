@@ -1,0 +1,8 @@
+{
+  "name": "GeekAIMusic",
+  "description": "GeekAIMusic - A smart, responsive Material 3 music player featuring lyrics generation via Gemini, local file scanning, Cloudflare KV analytics synchronization, desktop floating lyric window, and interactive streaming dynamic views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
